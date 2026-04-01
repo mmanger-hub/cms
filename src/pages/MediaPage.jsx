@@ -16,9 +16,7 @@ export default function MediaPage() {
     try {
       const formData = new FormData();
       Array.from(files).forEach((f) => formData.append('files', f));
-      await api.post('/media', formData, {
-        headers: { 'Content-Type': 'multipart/form-data' },
-      });
+      await api.post('/media', formData);
       await load();
     } finally {
       setUploading(false);

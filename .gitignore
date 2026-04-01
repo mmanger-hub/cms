@@ -1,2 +1,4 @@
 node_modules
 dist
+server/cms.sqlite
+server/.env
